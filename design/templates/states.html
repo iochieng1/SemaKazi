@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loading, empty and error states — SemaKazi</title>
+  <link rel="stylesheet" href="minimal.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <div class="wrap">
+      <a class="logo" href="home.html"><span>SemaKazi</span></a>
+      <nav aria-label="Main">
+        <a href="search.html">Find a fundi</a>
+        <a href="login.html">Log in</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap narrow">
+    <h1>Loading, empty and error states</h1>
+    <p class="soft">Reuse these wherever a page waits, has nothing to show, or fails.</p>
+
+    <section>
+      <h2>Loading</h2>
+      <div role="status" aria-label="Loading fundis">
+        <div class="ghost" style="width: 45%"></div>
+        <div class="ghost" style="width: 75%"></div>
+        <div class="ghost" style="width: 30%"></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Sending</h2>
+      <button class="btn full" type="button" disabled>Sending...</button>
+    </section>
+
+    <section>
+      <h2>Sent</h2>
+      <div class="note" role="status"><p><strong>Request sent to Juma.</strong> The reply will appear in <a href="dashboard-client.html">your requests</a>.</p></div>
+    </section>
+
+    <section>
+      <h2>Mistake in a form</h2>
+      <label for="phone">Phone number</label>
+      <input id="phone" type="tel" value="0700 000" aria-invalid="true" aria-describedby="phone-error" />
+      <p class="error" id="phone-error" role="alert">This number is too short. Use 10 digits, like 0700 000 000.</p>
+    </section>
+
+    <section>
+      <h2>No connection</h2>
+      <div class="note bad" role="alert"><p><strong>No connection.</strong> Check your data and try again. What you typed is still here.</p></div>
+      <button class="btn plain" type="button">Try again</button>
+    </section>
+
+    <section>
+      <h2>Login expired</h2>
+      <div class="note"><p><strong>Please log in again.</strong> You'll come straight back to this page.</p></div>
+      <a class="btn" href="login.html">Log in</a>
+    </section>
+
+    <section>
+      <h2>No search results</h2>
+      <p>No welders found in Kericho.</p>
+      <div class="actions">
+        <a class="btn plain" href="search.html">Search all towns</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>No requests yet</h2>
+      <p>Profiles with photos give clients more to go on. Add your first one.</p>
+      <a class="btn" href="dashboard-fundi.html">Add a photo</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>SemaKazi</span>
+      <a href="#">How trust works</a>
+      <a href="#">Privacy</a>
+      <a href="#">Help</a>
+    </div>
+  </footer>
+</body>
+</html>

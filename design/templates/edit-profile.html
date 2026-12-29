@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Edit profile — SemaKazi</title>
+  <link rel="stylesheet" href="minimal.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <div class="wrap">
+      <a class="logo" href="home.html"><span>SemaKazi</span></a>
+      <nav aria-label="Main">
+        <a href="dashboard-fundi.html">Dashboard</a>
+        <a href="home.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap narrow">
+    <p><a href="dashboard-fundi.html">Back to dashboard</a></p>
+    <h1>Edit profile</h1>
+    <div class="note" role="status"><p><strong>Saved.</strong> Clients can see your changes now.</p></div>
+
+    <form>
+      <div class="field">
+        <label for="trade">Trade</label>
+        <select id="trade" name="trade">
+          <option selected value="Electrician">Electrician (fundi wa umeme)</option>
+          <option value="Plumber">Plumber (fundi bomba)</option>
+          <option value="Carpenter">Carpenter (seremala)</option>
+          <option value="Mechanic">Mechanic (fundi wa magari)</option>
+          <option value="Welder">Welder (fundi wa kuchomelea)</option>
+          <option value="Tailor">Tailor (fundi cherehani)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="town">Town or area</label>
+        <input id="town" name="location" type="text" value="Nairobi, Kawangware" />
+      </div>
+      <div class="field">
+        <label for="phone">Phone number</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" value="0700 000 000" />
+      </div>
+      <div class="field">
+        <label for="bio">About your work</label>
+        <textarea id="bio" name="bio" maxlength="300" aria-describedby="bio-hint">8 years wiring homes and small businesses.</textarea>
+        <p class="hint" id="bio-hint">Up to 300 characters.</p>
+      </div>
+      <button class="btn full" type="submit">Save changes</button>
+    </form>
+
+    <section style="margin-top: 36px">
+      <h2>Photos</h2>
+      <img src="img/wiring.svg" alt="Distribution board with new breakers" width="800" height="600" loading="lazy" style="border-radius: 10px" />
+      <div class="field" style="margin-top: 14px">
+        <label for="cap">Caption</label>
+        <input id="cap" type="text" value="New distribution board, Kawangware" />
+      </div>
+      <div class="actions">
+        <button class="btn plain" type="button">Save caption</button>
+        <button class="btn danger" type="button">Delete photo</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>SemaKazi</span>
+      <a href="#">How trust works</a>
+      <a href="#">Privacy</a>
+      <a href="#">Help</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard — SemaKazi</title>
+  <link rel="stylesheet" href="minimal.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <div class="wrap">
+      <a class="logo" href="home.html"><span>SemaKazi</span></a>
+      <nav aria-label="Main">
+        <a href="dashboard-fundi.html" aria-current="page">Dashboard</a>
+        <a href="home.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section>
+      <h1>Hello, Juma</h1>
+      <p><strong>Your profile is almost ready.</strong> Add one more photo to finish it.</p>
+      <div class="bar" role="progressbar" aria-label="Profile completed" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><b style="width: 80%"></b></div>
+      <div class="actions">
+        <a class="btn" href="edit-profile.html">Finish profile</a>
+        <a class="btn plain" href="profile.html">View public profile</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Requests</h2>
+      <ul class="rows">
+        <li>
+          <div class="head"><h3>Amina Hassan</h3><span class="status">New</span></div>
+          <p>Two sockets in the kitchen stopped working. Can you come this week?</p>
+          <p class="soft small">Prefers 4 January 2027</p>
+          <div class="actions">
+            <button class="btn" type="button">Accept</button>
+            <button class="btn plain" type="button">Decline</button>
+          </div>
+        </li>
+        <li>
+          <div class="head"><h3>Brian Kiptoo</h3><span class="status">Accepted</span></div>
+          <p>Wire a new shop in Kawangware, about 20 square metres.</p>
+          <div class="actions">
+            <a class="btn plain" href="tel:+254700000000">Call</a>
+            <a class="btn plain" href="https://wa.me/254700000000">WhatsApp</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Your work</h2>
+      <div class="gallery">
+        <label class="upload">
+          <input type="file" accept="image/*" />
+          <strong>Add a photo</strong>
+          <span class="soft small">Camera or gallery</span>
+        </label>
+        <figure>
+          <img src="img/wiring.svg" alt="Distribution board with new breakers" width="800" height="600" loading="lazy" />
+          <figcaption>New distribution board, Kawangware</figcaption>
+        </figure>
+        <figure>
+          <img src="img/lights.svg" alt="Three pendant lights over a table" width="800" height="600" loading="lazy" />
+          <figcaption>Dining lights, Lavington</figcaption>
+        </figure>
+        <figure>
+          <img src="img/socket.svg" alt="White double wall socket" width="800" height="600" loading="lazy" />
+          <figcaption>Socket replacement, Kibera</figcaption>
+        </figure>
+      </div>
+      <p style="margin-top: 18px"><a href="edit-profile.html">Edit photos and captions</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>SemaKazi</span>
+      <a href="#">How trust works</a>
+      <a href="#">Privacy</a>
+      <a href="#">Help</a>
+    </div>
+  </footer>
+</body>
+</html>

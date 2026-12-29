@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Send a request — SemaKazi</title>
+  <link rel="stylesheet" href="minimal.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <div class="wrap">
+      <a class="logo" href="home.html"><span>SemaKazi</span></a>
+      <nav aria-label="Main">
+        <a href="search.html">Find a fundi</a>
+        <a href="dashboard-client.html">Requests</a>
+        <a href="home.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap narrow">
+    <p><a href="profile.html">Back to Juma's profile</a></p>
+    <h1>Send Juma a request</h1>
+    <p class="soft">Juma will see your name and phone number.</p>
+
+    <form action="states.html">
+      <div class="field">
+        <label for="job">What do you need done?</label>
+        <textarea id="job" name="message" required placeholder="e.g. Two sockets in the kitchen stopped working"></textarea>
+      </div>
+      <div class="field">
+        <label for="date">Preferred date (optional)</label>
+        <input id="date" name="date" type="date" min="2026-12-29" />
+      </div>
+      <div class="field">
+        <label for="phone">Your phone number</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" required value="0700 000 000" />
+      </div>
+      <button class="btn full" type="submit">Send request</button>
+    </form>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>SemaKazi</span>
+      <a href="#">How trust works</a>
+      <a href="#">Privacy</a>
+      <a href="#">Help</a>
+    </div>
+  </footer>
+</body>
+</html>

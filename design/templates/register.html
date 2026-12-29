@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Create your account — SemaKazi</title>
+  <link rel="stylesheet" href="minimal.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <div class="wrap">
+      <a class="logo" href="home.html"><span>SemaKazi</span></a>
+      <nav aria-label="Main">
+        <a href="search.html">Find a fundi</a>
+        <a href="login.html">Log in</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap narrow">
+    <h1>Create your account</h1>
+    <p class="soft">Already have one? <a href="login.html">Log in</a></p>
+
+    <form action="dashboard-fundi.html">
+      <fieldset>
+        <legend>I want to</legend>
+        <div class="choice">
+          <label><input type="radio" name="role" value="fundi" checked /> Get work</label>
+          <label><input type="radio" name="role" value="client" /> Hire a fundi</label>
+        </div>
+      </fieldset>
+      <div class="field">
+        <label for="name">Name or business name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required />
+      </div>
+      <!-- Trade and town: show for "Get work" only -->
+      <div class="field">
+        <label for="trade">Trade</label>
+        <select id="trade" name="trade" required>
+          <option value="">Choose your trade</option>
+          <option value="Electrician">Electrician (fundi wa umeme)</option>
+          <option value="Plumber">Plumber (fundi bomba)</option>
+          <option value="Carpenter">Carpenter (seremala)</option>
+          <option value="Mechanic">Mechanic (fundi wa magari)</option>
+          <option value="Welder">Welder (fundi wa kuchomelea)</option>
+          <option value="Tailor">Tailor (fundi cherehani)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="town">Town or area</label>
+        <input id="town" name="location" type="text" autocomplete="address-level2" required placeholder="e.g. Kawangware" />
+      </div>
+      <div class="field">
+        <label for="phone">Phone number</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="07.. or 01.." aria-describedby="phone-hint" />
+        <p class="hint" id="phone-hint">Shown on your profile so clients can call or WhatsApp you.</p>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required />
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required aria-describedby="pw-hint" />
+        <p class="hint" id="pw-hint">At least 8 characters.</p>
+      </div>
+      <button class="btn full" type="submit">Create account</button>
+    </form>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>SemaKazi</span>
+      <a href="#">How trust works</a>
+      <a href="#">Privacy</a>
+      <a href="#">Help</a>
+    </div>
+  </footer>
+</body>
+</html>

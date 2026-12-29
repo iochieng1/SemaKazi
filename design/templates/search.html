@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Electricians in Nairobi — SemaKazi</title>
+  <link rel="stylesheet" href="minimal.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <div class="wrap">
+      <a class="logo" href="home.html"><span>SemaKazi</span></a>
+      <nav aria-label="Main">
+        <a href="search.html" aria-current="page">Find a fundi</a>
+        <a href="login.html">Log in</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <h1>Find a fundi</h1>
+    <form class="searchbar inline" action="search.html">
+      <div class="field">
+        <label for="trade">Trade</label>
+        <select id="trade" name="trade">
+          <option value="">Any trade</option>
+          <option selected value="Electrician">Electrician (fundi wa umeme)</option>
+          <option value="Plumber">Plumber (fundi bomba)</option>
+          <option value="Carpenter">Carpenter (seremala)</option>
+          <option value="Mechanic">Mechanic (fundi wa magari)</option>
+          <option value="Welder">Welder (fundi wa kuchomelea)</option>
+          <option value="Tailor">Tailor (fundi cherehani)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="location">Town or area</label>
+        <input id="location" name="location" type="text" autocomplete="address-level2" placeholder="e.g. Kawangware" value="Nairobi" />
+      </div>
+      <button class="btn" type="submit">Search</button>
+    </form>
+
+    <section style="margin-top: 28px" aria-labelledby="found">
+      <div role="status"><h2 id="found">4 fundis found</h2></div>
+      <ul class="rows">
+        <li>
+          <a class="person" href="profile.html">
+            <img src="img/wiring.svg" alt="Distribution board" width="800" height="600" />
+            <div>
+              <h3>Juma Otieno</h3>
+              <p class="soft">Electrician, Nairobi, Kawangware</p>
+              <p><span class="stars"><i aria-hidden="true">★</i> 4.8</span> <span class="soft">(12 reviews)</span></p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="person" href="profile.html">
+            <img src="img/solar.svg" alt="Solar panels on a roof" width="800" height="600" />
+            <div>
+              <h3>Collins Njoroge</h3>
+              <p class="soft">Electrician, Nairobi, Rongai</p>
+              <p><span class="stars"><i aria-hidden="true">★</i> 4.5</span> <span class="soft">(6 reviews)</span></p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="person" href="profile.html">
+            <img src="img/lights.svg" alt="Pendant lights over a table" width="800" height="600" loading="lazy" />
+            <div>
+              <h3>Grace Atieno</h3>
+              <p class="soft">Electrician, Nairobi, Kibera</p>
+              <p><span class="soft">No reviews yet</span></p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="person" href="profile.html">
+            <img src="img/socket.svg" alt="Double wall socket" width="800" height="600" loading="lazy" />
+            <div>
+              <h3>Peter Mwangi</h3>
+              <p class="soft">Electrician, Nairobi, Ngong Road</p>
+              <p><span class="stars"><i aria-hidden="true">★</i> 4.2</span> <span class="soft">(3 reviews)</span></p>
+            </div>
+          </a>
+        </li>
+      </ul>
+      <a class="btn plain full" href="#">Show more</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>SemaKazi</span>
+      <a href="#">How trust works</a>
+      <a href="#">Privacy</a>
+      <a href="#">Help</a>
+    </div>
+  </footer>
+</body>
+</html>

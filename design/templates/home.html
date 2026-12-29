@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Find a fundi — SemaKazi</title>
+  <link rel="stylesheet" href="minimal.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <div class="wrap">
+      <a class="logo" href="home.html"><span>SemaKazi</span></a>
+      <nav aria-label="Main">
+        <a href="search.html">Find a fundi</a>
+        <a href="login.html">Log in</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <div class="hero">
+        <div>
+          <h1>Find a fundi whose work you can see</h1>
+          <p class="soft">Look at finished jobs and client reviews, then call. You don't need an account.</p>
+          <form class="searchbar" action="search.html">
+            <div class="field">
+              <label for="trade">Trade</label>
+              <select id="trade" name="trade">
+                <option value="">Any trade</option>
+                <option value="Electrician">Electrician (fundi wa umeme)</option>
+                <option value="Plumber">Plumber (fundi bomba)</option>
+                <option value="Carpenter">Carpenter (seremala)</option>
+                <option value="Mechanic">Mechanic (fundi wa magari)</option>
+                <option value="Welder">Welder (fundi wa kuchomelea)</option>
+                <option value="Tailor">Tailor (fundi cherehani)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="location">Town or area</label>
+              <input id="location" name="location" type="text" autocomplete="address-level2" placeholder="e.g. Kawangware" />
+            </div>
+            <button class="btn" type="submit">Search</button>
+          </form>
+        </div>
+        <img src="img/wiring.svg" alt="Newly wired distribution board on a wall" width="800" height="600" />
+      </div>
+    </div>
+
+    <div class="wrap" style="margin-top: 44px">
+      <section>
+        <h2>Browse by trade</h2>
+        <ul class="chips">
+          <li><a href="search.html">Electricians</a></li>
+          <li><a href="search.html">Plumbers</a></li>
+          <li><a href="search.html">Carpenters</a></li>
+          <li><a href="search.html">Mechanics</a></li>
+          <li><a href="search.html">Welders</a></li>
+          <li><a href="search.html">Tailors</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>What you'll see on a profile</h2>
+        <div class="three">
+          <div>
+            <h3>Photos of their work</h3>
+            <p class="soft">Added by the fundi. Ask about a job you like.</p>
+          </div>
+          <div>
+            <h3>Client reviews</h3>
+            <p class="soft">Written by people with a client account.</p>
+          </div>
+          <div>
+            <h3>Endorsed skills</h3>
+            <p class="soft">Opinions from other users, not a licence or certificate.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="band">
+      <div class="wrap">
+        <h2>Are you a fundi?</h2>
+        <p>Show your work and let clients reach you. It's free.</p>
+        <a class="btn" href="register.html">Create your profile</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>SemaKazi</span>
+      <a href="#">How trust works</a>
+      <a href="#">Privacy</a>
+      <a href="#">Help</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SemaKazi design templates</title>
+  <link rel="stylesheet" href="minimal.css" />
+  <style>
+    .screens { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 36px 24px; }
+    .screens h2 { margin-bottom: 8px; }
+    .phone { width: 270px; height: 540px; overflow: hidden; border: 1px solid var(--edge); border-radius: 18px; }
+    .phone iframe { width: 360px; height: 720px; border: 0; transform: scale(0.75); transform-origin: 0 0; }
+  </style>
+</head>
+<body>
+  <main class="wrap" style="max-width: 1240px">
+    <h1>SemaKazi design templates</h1>
+    <p class="soft">Ten minimalist screens at phone size. Open one to see it full width. All people, reviews and phone numbers are samples.</p>
+    <ul class="screens" style="margin-top: 32px">
+      <li>
+        <h2><a href="home.html">Home</a></h2>
+        <div class="phone"><iframe src="home.html" title="Home preview" loading="lazy" tabindex="-1"></iframe></div>
+      </li>
+      <li>
+        <h2><a href="search.html">Search results</a></h2>
+        <div class="phone"><iframe src="search.html" title="Search results preview" loading="lazy" tabindex="-1"></iframe></div>
+      </li>
+      <li>
+        <h2><a href="profile.html">Fundi profile</a></h2>
+        <div class="phone"><iframe src="profile.html" title="Fundi profile preview" loading="lazy" tabindex="-1"></iframe></div>
+      </li>
+      <li>
+        <h2><a href="request.html">Send a request</a></h2>
+        <div class="phone"><iframe src="request.html" title="Send a request preview" loading="lazy" tabindex="-1"></iframe></div>
+      </li>
+      <li>
+        <h2><a href="register.html">Sign up</a></h2>
+        <div class="phone"><iframe src="register.html" title="Sign up preview" loading="lazy" tabindex="-1"></iframe></div>
+      </li>
+      <li>
+        <h2><a href="login.html">Log in</a></h2>
+        <div class="phone"><iframe src="login.html" title="Log in preview" loading="lazy" tabindex="-1"></iframe></div>
+      </li>
+      <li>
+        <h2><a href="dashboard-fundi.html">Fundi dashboard</a></h2>
+        <div class="phone"><iframe src="dashboard-fundi.html" title="Fundi dashboard preview" loading="lazy" tabindex="-1"></iframe></div>
+      </li>
+      <li>
+        <h2><a href="edit-profile.html">Edit profile</a></h2>
+        <div class="phone"><iframe src="edit-profile.html" title="Edit profile preview" loading="lazy" tabindex="-1"></iframe></div>
+      </li>
+      <li>
+        <h2><a href="dashboard-client.html">Client requests</a></h2>
+        <div class="phone"><iframe src="dashboard-client.html" title="Client requests preview" loading="lazy" tabindex="-1"></iframe></div>
+      </li>
+      <li>
+        <h2><a href="states.html">Page states</a></h2>
+        <div class="phone"><iframe src="states.html" title="Page states preview" loading="lazy" tabindex="-1"></iframe></div>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>

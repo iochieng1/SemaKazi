@@ -1,48 +1,64 @@
 # SemaKazi
 
-> A verified skills & reputation platform for Kenya's informal-sector workers (fundis).
+> A skills, reputation and discovery platform for Kenya's informal economy, starting with fundis (skilled tradespeople).
 
-## Problem statement
+## Problem
 
-Kenya has one of the youngest populations in the world (median age ~20), and
-the overwhelming majority of its workforce is employed in the informal sector
-— artisans, electricians, carpenters, mechanics, tailors, and other skilled
-tradespeople known locally as "fundis." Despite real skill, these workers have
-no digital way to prove their competence to someone outside their existing
-social network. Clients rely entirely on word-of-mouth, which:
+Most of Kenya's workforce is in the informal sector. Many skilled fundis,
+such as electricians, plumbers, carpenters, mechanics, welders and tailors,
+rely on word of mouth and have no simple way to show their work to someone new.
 
-- Limits skilled fundis to a small, slow-growing client base
-- Lets unskilled or dishonest workers pose as experienced professionals
-- Gives clients no way to compare or verify quality before hiring
+- Skilled workers are overlooked because they are less connected
+- Clients have little consistent information for comparing workers
+- Photos, reviews and recommendations are scattered across chats and social media
 
-SemaKazi solves this by giving fundis a public, verifiable profile built from
-three trust signals: **proof-of-work** (photo/video of completed jobs),
-**client ratings**, and **peer-endorsed skill badges**.
+## What SemaKazi does
+
+Workers get a public profile with three trust signals: **proof of work**
+(examples of completed jobs), **client reviews** and **peer endorsements**.
+Clients use them to make a more informed choice before making contact.
+
+These signals are information, not guarantees. SemaKazi does not certify
+workers or verify their identity or skills.
+
+SemaKazi is a directory and reputation platform, not a booking or payment
+marketplace. Clients and workers agree prices, dates and payment directly.
 
 ## Who it's for
 
-- **Fundis** — skilled informal-sector workers who want to build a
-  discoverable reputation and reach clients beyond their existing network
-- **Clients** — people who need a trade done and want some evidence of
-  quality before they hire a stranger
+- **Workers** who want to show their skills and reach clients beyond their
+  existing network
+- **Clients** who want to see someone's work and reputation before
+  contacting them
 
-## MVP scope (what this build actually covers)
+## What works today
 
-- Fundi and client registration/login
-- Fundi profile: trade, location, bio, contact
-- Proof-of-work uploads (media + caption)
-- Client ratings & reviews per fundi
-- Peer skill-badge endorsements
-- Search/filter fundis by trade and location
+- Registration and login as a fundi or a client
+- Fundi profiles with trade, location, bio and phone number
+- Proof of work, added as an image link with a caption
+- Client ratings and reviews, and skill endorsements
+- Search by trade and location, without an account
+- Contact by phone, WhatsApp or a simple job request
 
-## Out of scope for MVP
+## Planned for v1
 
-- Payments or in-app job booking/escrow
-- SMS/USSD access for non-smartphone users
-- Admin moderation dashboard
-- Real-time chat between client and fundi
+- One account for both roles, with an optional professional profile
+- Account recovery
+- A fixed list of launch trades that can be extended without code changes
+- Photo upload from a phone
+- Stronger review and endorsement rules
+- Reporting, basic moderation and contact privacy
 
-(See `docs/PRD.md` for the full breakdown, including user stories.)
+## Not in v1
+
+- Payments or escrow
+- Real-time chat
+- Bidding or tenders
+- Booking calendars (a job request is only a way to make contact)
+- Automated guarantees of quality
+- SMS/USSD access
+
+See the [PRD](docs/PRD.md) for full scope, decisions and pilot measures.
 
 ## Tech stack
 
@@ -51,33 +67,40 @@ three trust signals: **proof-of-work** (photo/video of completed jobs),
 | Backend | Node.js + Express |
 | Database | SQLite (better-sqlite3) |
 | Auth | JWT + bcrypt |
-| Frontend | HTML/CSS/JS (Phase 2) |
-| Media storage | Cloudinary/S3 (Phase 2) |
-| Deployment | Render/Railway (backend), Vercel or static host (frontend) |
+| Frontend | HTML/CSS/JS |
+| Media | External image links for now; upload is planned |
+| Deployment | Render; see the [deployment guide](docs/DEPLOY_RENDER.md) |
 
 ## Project status
 
+The first version is built. It is now being improved for a small pilot.
+
 | Phase | Scope | Status |
 |---|---|---|
-| 0 | Planning, README, PRD, repo setup | ✅ |
-| 1 | Backend foundation: models, auth, core APIs | ✅ |
-| 2 | Frontend: auth pages, search, profile, dashboard | ✅ |
-| 3 | Ratings/trust logic, search filtering | ✅ (delivered as part of Phases 1–2) |
-| 4 | Tests, polish | ✅ |
-| 5 | Deployment | ⏳ |
+| 0 | [Backend](docs/BACKEND_AUDIT.md) and [frontend](docs/FRONTEND_AUDIT.md) audits | ✅ |
+| 1 | Product definition: PRD, trust and safety rules | ⏳ |
+| 2 | UX and visual redesign | ⏳ |
+| 3 | Core improvements: accounts, categories, uploads, trust, moderation | Planned |
+| 4 | Deployment readiness | Planned |
+| 5 | Small pilot in one area | Planned |
+| 6 | Expansion, if the pilot supports it | Planned |
 
 ## Repo structure
 
 ```
 semakazi/
 ├── docs/
-│   └── PRD.md
-├── semakazi-backend/       # Phase 1 (see its own README for setup)
+│   ├── PRD.md
+│   ├── BACKEND_AUDIT.md
+│   ├── FRONTEND_AUDIT.md
+│   ├── DATABASE_BACKUPS.md
+│   └── DEPLOY_RENDER.md
+├── semakazi-backend/       # See its own README for setup
 │   └── src/
 │       ├── db/
 │       ├── middleware/
 │       └── routes/
-└── semakazi-frontend/      # Phase 2
+└── semakazi-frontend/
     ├── css/
     ├── js/
     │   ├── config.js
@@ -105,6 +128,6 @@ python3 -m http.server 8080
 
 Then visit `http://localhost:8080` in your browser.
 
-Verified working end-to-end locally: registration, login, fundi search,
+Tested end-to-end locally: registration, login, fundi search,
 profile view with reviews, and the dashboard flow (edit profile, add
 proof-of-work).

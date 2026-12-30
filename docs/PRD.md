@@ -33,6 +33,17 @@ SemaKazi is a **directory and reputation platform, not a booking or payment mark
 - **"LinkedIn for jua kali"** explains the ambition, but is not a design guide. The product must be mobile-first, visual, location-aware and simple.
 - **We do not promise quality.** SemaKazi improves the information a client has before making contact. It must not describe workers as guaranteed, certified or "verified" beyond what has actually been checked.
 
+## Product decisions
+
+These answer the questions raised while revising this PRD. Each one holds for v1 unless the evidence in the last column appears.
+
+| ID | Question | Decision | Why | Revisit if |
+| --- | --- | --- | --- | --- |
+| D1 | Do job requests belong in v1? | **Yes, as a contact method only.** Call them "contact requests" in the app, and replace "Accepted" with wording such as "Happy to talk". | They are already built, help clients who prefer not to call, and give the pilot a contact signal we can count. | Users treat them as confirmed bookings, or hardly use them. |
+| D2 | Are construction trades a launch category? | **No. Launch with the six listed trades.** Construction trades, such as masons, painters and tilers, are first in line afterwards. | "Construction" covers many different trades. A short list makes it easier to recruit enough workers in each one for searches to be useful. | The pilot shows clear demand, using the [expansion rules](#expansion-model). |
+| D3 | Does the pilot need identity verification? | **No. It is not offered or shown in v1.** The team recruits pilot workers directly and handles impersonation through reports. | It does not prove skill, may give false confidence, and means collecting sensitive documents that must be protected. | Impersonation is confirmed during the pilot, or clients say its absence stops them making contact. Get data protection advice first. |
+| D4 | What counts as a complete profile, an active profile and a meaningful work example? | **Use the [pilot definitions](#pilot-definitions) below**, and keep them unchanged during the pilot. | Changing a definition midway would make the results impossible to compare. | The pilot has ended. Record any change before the next one. |
+
 ## Users
 
 | User | Needs | What SemaKazi gives them |
@@ -63,7 +74,7 @@ SemaKazi is a **directory and reputation platform, not a booking or payment mark
 5. Welders
 6. Tailors
 
-The Project Capsule also mentions construction-related trades and other crafts. These are the first candidates to add, but are not in the launch list.
+The Project Capsule also mentions construction-related trades and other crafts. These are the first candidates to add after launch (D2).
 
 ### Expansion model
 
@@ -120,7 +131,7 @@ Each signal is shown separately, with its limits explained. None may be presente
 | Peer endorsements | Other workers recognise a stated skill | That the worker holds a licence or formal qualification |
 | Identity verification | Some identity details were checked | Skill or quality |
 
-**Identity verification is not a v1 feature.** It is defined here so that nothing else is mistaken for it. Whether the pilot needs it is an [open question](#open-questions).
+**Identity verification is not a v1 feature.** It is defined here so that nothing else is mistaken for it. See D3 in [Product decisions](#product-decisions).
 
 Issue #55 will define the exact wording, review rules, contact privacy and moderation process.
 
@@ -157,7 +168,7 @@ Also excluded: a large admin suite beyond what safety needs, and category-specif
 
 ### Where contact requests fit
 
-The app already lets a client send a worker a short message with an optional preferred date, which the worker can accept or decline. **This stays in v1 as a contact method only.** "Accepted" means the worker is willing to talk. It is not a booking or a contract, and the wording in the app must not suggest otherwise. We will not add calendars, availability, pricing or job tracking to it.
+The app already lets a client send a worker a short message with an optional preferred date, which the worker can accept or decline. **This stays in v1 as a contact method only (D1).** Accepting one means the worker is willing to talk. It is not a booking or a contract, and the wording in the app must not suggest otherwise. We will not add calendars, availability, pricing or job tracking to it.
 
 ## Pilot success measures
 
@@ -172,13 +183,15 @@ Registrations and page views alone do not show success. The pilot asks whether S
 | Client confidence | Did the information help clients choose? | Clients who say it helped ÷ clients asked, by short survey or interview |
 | Worker value | Do workers get enquiries beyond their usual network? | Workers reporting at least one such enquiry ÷ workers asked |
 | Trust and safety | Is the platform safe, and do we respond? | Number of reports, confirmed fake reviews and impersonation attempts, and median time to resolve |
-| Retention | Do workers keep using it? | Workers who update their profile or add work in a later month ÷ workers active at the start |
+| Retention | Do workers keep using it? | Workers who update their profile or add work in a later month ÷ workers with an active profile at the start |
 
-**Working definitions**, to confirm before the pilot:
+### Pilot definitions
 
-- **Complete profile:** name, service, location, bio, a working contact method and at least one work example.
-- **Active profile:** a professional profile that is publicly visible and not hidden by moderation.
-- **Meaningful work example:** a photo that displays correctly, relates to the worker's service and has a caption. Checked by a person during the pilot.
+- **Complete profile:** has a name, service, location, bio, at least one working way to make contact, and at least one work example.
+- **Active profile:** a professional profile that is switched on, publicly visible and not hidden by moderation. It does not have to be complete.
+- **Meaningful work example:** a photo that displays correctly, relates to the worker's service and has a caption describing the job. A team member checks this by hand during the pilot. It does not confirm who did the work.
+
+### Targets and data collection
 
 **Targets:** there are no numeric targets yet. We set them after a baseline from the first pilot users, not before.
 
@@ -198,7 +211,8 @@ The product improves the existing application; it is not a rewrite. The main gap
 | Trustworthy reviews | One client can post many reviews of the same worker, and any user can hide a review by reporting it | #59, #60 |
 | Reporting and moderation | Reviews only, with no admin screen | #60 |
 | Contact preference and privacy | None. The API makes every phone number public, including clients' | #60 |
-| Honest trust wording | The home page says "SKILL VERIFIED" | #55, #56 |
+| Honest trust wording | The home page says "SKILL VERIFIED", and the client dashboard says "verified fundi" | #55, #56 |
+| Contact request wording | The app says "job request" and "Accepted" | #56 |
 | WhatsApp sharing previews | None | #56 |
 | Pilot measurement | None | #63 |
 
@@ -220,7 +234,6 @@ The product improves the existing application; it is not a rewrite. The main gap
 | Question | Decide in |
 | --- | --- |
 | How do we confirm that a review comes from a real interaction? | #55 |
-| Is identity verification practical, lawful and proportionate for the pilot? | #55 |
 | How do we handle disputes, defamatory reviews and stolen photos? | #55 |
 | How do we show contact details while limiting spam and privacy risks? | #55 |
 | What is the smallest moderation process the team can run reliably? | #55 |
